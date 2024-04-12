@@ -23,7 +23,7 @@ Deprecated==1.2.13
 distlib==0.3.6
 distro==1.8.0
 distro-info==1.5
-dnspython==2.3.0
+dnspython==2.6.1
 duplicity==0.8.22
 fasteners==0.17.3
 filelock==3.9.0
